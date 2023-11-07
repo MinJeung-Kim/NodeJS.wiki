@@ -16,3 +16,14 @@
 - `Production quality`
 - 방대한 `Tools`
 - 서버의 좋은 성능을 기대할 수 있다.
+
+### JavaScript Runtime
+- javaScript Engine으로 `v8`을 사용한다.
+- **v8 Engine** : `C++`로 `EcmaScript`표준과 `webAssembly`를 구현하여 성능이 좋다.
+
+### Single Thread
+- 
+
+### Non-Blocking I/O
+
+### Event-Driven
