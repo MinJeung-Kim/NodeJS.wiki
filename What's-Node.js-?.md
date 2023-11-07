@@ -68,3 +68,4 @@ Source Code 실행         Node.js APP          Call Stack         Task Queue   
 
 
 ```
+- 요청이 들어오면 하나의 Thread가 데이터베이스나 네트워크에 위임하여 여러 요청을 처리한다.
