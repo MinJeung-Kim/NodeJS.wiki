@@ -68,4 +68,7 @@ Source Code 실행         Node.js APP          Call Stack         Task Queue   
 
 
 ```
+- 멀티쓰레드를 사용하는 기존 방식과는 다르게
 - 요청이 들어오면 하나의 Thread가 데이터베이스나 네트워크에 위임하여 여러 요청을 처리한다.
+- CPU가 무거운 이미지나 동영상을 처리할때는 Go등이 적합하다.
+- 개별적인 `분산서버`를 만들거나 `AWS Lambda` 또는 `Google Cloud Functions`등을 사용하면 CPU가 무거운 일들을 처리할 수 있다.
