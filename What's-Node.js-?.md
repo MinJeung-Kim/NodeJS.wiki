@@ -45,3 +45,7 @@
 <br />
 
 ## ♾️노드의 동작 방식
+```
+   📄</>        =>         📟           =>      🪣        <=>      🛒
+Source Code 실행         Node.js APP          Call Stack         Task Queue
+```
