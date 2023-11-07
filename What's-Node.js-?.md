@@ -6,3 +6,12 @@
    - Browser : `Web Site` `Web Application`
    - Computer : `Backend & Server` `Front-end` `Scripting & Automation`
 
+<br />
+
+## 🏋️노드의 장점
+- 자바스크립트로 `client`와 `server`를 구현할 수 있기때문에 생산성이 높다.
+- 빠르게 프로토타입을 구현할 수 있다.
+- 절반이 넘는 개발자들이 Node.js를 사용하고 있다.
+- 강력한 `Community` 형성
+- `Production quality`
+- 방대한 `Tools`
