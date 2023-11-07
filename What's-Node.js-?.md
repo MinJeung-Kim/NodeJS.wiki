@@ -15,3 +15,4 @@
 - 강력한 `Community` 형성
 - `Production quality`
 - 방대한 `Tools`
+- 서버의 좋은 성능을 기대할 수 있다.
