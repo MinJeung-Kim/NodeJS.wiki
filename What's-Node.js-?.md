@@ -22,7 +22,10 @@
 - **v8 Engine** : `C++`로 `EcmaScript`표준과 `webAssembly`를 구현하여 성능이 좋다.
 
 ### Single Thread
-- 
+- 프로세스안에 각각 담당하고 있는 일을 처리.
+- 단점 
+   - 메모리 사용량의 증가.
+   - Thread가 많을수록 비용 증가.
 
 ### Non-Blocking I/O
 
