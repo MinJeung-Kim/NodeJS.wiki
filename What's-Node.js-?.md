@@ -46,11 +46,12 @@
 
 ## ♾️노드의 동작 방식
 ```
-   ①📄</>        =>        ②📟        =>       ③🪣       <=>     ④🛒
-Source Code 실행         Node.js APP          Call Stack         Task Queue
+   ①📄</>        =>        ②📟        =>       ③🪣       <=>     ④🛒         <=>     ⑤♾️
+Source Code 실행         Node.js APP          Call Stack         Task Queue          Event Loop
 ```
 ① NodeJS runtime 환경에 사용자가 작성한 code 실행  
 ② 실제로는 Node.js App에서 동작하는데 내부 메모리의 종류에는 `Memory Heap`, `Call Stack`가 있다.  
 ③ Call Stack는 호출 순서를 기억하며, 작업이 끝나면 호출한 곳으로 돌아간다.  
     `main()` -> `first()` -> `second()`   
-④ Non-Blocking방식이므로, 비동기적으로 동작하기위해 callback를 Task Queue(대기)에 저장한다.
+④ Non-Blocking방식이므로, 비동기적으로 동작하기위해 callback를 Task Queue(대기)에 저장한다.  
+⑤ `Call Stack`이 비어있다면 `Event Loop`가 `Task Queue`에서 가지고 오는 역할을 한다.
