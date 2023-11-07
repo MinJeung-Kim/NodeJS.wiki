@@ -55,3 +55,16 @@ Source Code 실행         Node.js APP          Call Stack         Task Queue   
     `main()` -> `first()` -> `second()`   
 ④ Non-Blocking방식이므로, 비동기적으로 동작하기위해 callback를 Task Queue(대기)에 저장한다.  
 ⑤ `Call Stack`이 비어있다면 `Event Loop`가 `Task Queue`에서 가지고 오는 역할을 한다.
+
+### 노드로 서버를 구현했을 경우
+```
+        🐥        🧑‍💻       🤷‍♂️    
+      request   request   request
+          ↘       ↓         ↙
+                  ⏰
+              Main Thread
+                ↙ ↓ ↘      
+               ☁️ 🗄️ ☁️
+
+
+```
