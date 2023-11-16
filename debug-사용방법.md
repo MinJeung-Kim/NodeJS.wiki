@@ -6,13 +6,15 @@
 
 ## 🐞Interactive Debugging
 ### Debug Tool 사용방법
+- Debug 실행  
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/7a0bfb06-4c64-4316-95b5-4f0f4e069bc4" width="60%" height="auto" /> 
 
    1. `Breakpoint` 잡기
-   2. VS Code의 Debug버튼 클릭 -> `Run and Deug` 클릭
+   2. VS Code의 Debug버튼 클릭 -> `Run and Debug` 클릭
    3. `Node.js` 클릭
 <br />
 
+- Debug options
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/7e056f46-6a09-4f5b-a826-2fc6ce12dbbd" width="60%" height="auto" />  
 
 `Continue :` 다음 Breakpoint로 이동.  
@@ -20,5 +22,7 @@
 `Step Into :` 코드를 한줄 씩 읽다가 Step Into를 클릭하면 함수 안으로 들어간다.  
 `Step Out :` 함수를 호출한 시점 밖으로 나간다. 
 <br />
+<br />
 
+- Watch 활용
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/26949374-811c-42ba-85d0-28a0b24b91be" width="60%" height="auto" />  
