@@ -42,7 +42,7 @@
 <br />
 <br />
 
-## Debug 자동 재 실행
+## 👉Debug 자동 재 실행
 - 코드를 수정할 경우, 디버그를 멈추고 다시 시작해야되는 불편함 개선.
 - `create a launch.json file` -> `Node.js`
 - launch.json파일이 생성되면 configurations에 아래 코드 추가.
