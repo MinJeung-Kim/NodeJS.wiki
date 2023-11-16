@@ -33,6 +33,14 @@
 - `scripts{}`에 `"roxie": "node app"` 임의로 명령어를 지정했다면 `$npm run roxie`로 `run`을 붙여서 사용한다.
 <br />
 
-## License(ISC)
+## 📃License(ISC)
 - license의 종류 확인 : https://spdx.org/licenses/  
 - ISC 정보(한국어) 확인 : https://www.olis.or.kr/license/Detailselect.do?lType=spdx&lId=1074
+<br />
+
+## 📑라이브러리 버전 관리
+```
+  1️⃣.   0️⃣.   0️⃣
+Major  Minor  Patch
+```
+
