@@ -15,3 +15,19 @@
 ### yarn
 - npm의 문제를 개선하기위해 만듦.
 - npm과 서로 호환이 가능하다.
+<br />
+
+## ✅NPM 시작하기
+- `npm init` 명령어로 package.json 생성 
+   - `package name: (npm)` 패키지 이름
+   - `version: (1.0.0)`   버전                                                                                   
+   - `description:` 프로젝트 설명                                                                            
+   - `entry point:` (index.js) 어떤 파일이 시작점인지 설정                                                                       
+   - `test command:`   test 명령어                                                                                      
+   - `git repository:` git 주소                                                                                     
+   - `keywords:` 나중에 npm으로 제공한다면 사람들이 검색할 키워드  
+   - `author:` 제작사
+   - `license: (ISC)` 
+- `npm init --yes`를 사용하면 자동으로 옵션이 설정되어 만들어진다.
+   <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/2c5785ac-ae37-4375-a366-ed2aeb68b660" width="60%" height="auto" /> 
+- `scripts{}`에 `"roxie": "node app"` 임의로 명령어를 지정했다면 `$npm run roxie`로 `run`을 붙여서 사용한다.
