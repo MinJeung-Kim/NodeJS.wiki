@@ -6,5 +6,9 @@
 
 ## Interactive Debugging
 ### Debug Tool 사용방법
-
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/7a0bfb06-4c64-4316-95b5-4f0f4e069bc4" width="60%" height="auto" /> 
+
+   1. `Breakpoint` 잡기
+   2. VS Code의 Debug버튼 클릭 -> `Run and Deug` 클릭
+   3. `Node.js` 클릭
+
