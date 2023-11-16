@@ -25,4 +25,5 @@
 <br />
 
 - Watch 활용
+   - 관심있는, 지켜보고싶은 변수나 로직을 작성해서 계속 확인할 수 있다.
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/26949374-811c-42ba-85d0-28a0b24b91be" width="60%" height="auto" />  
