@@ -4,7 +4,7 @@
 - 원하는 `ux/ui`, `logic/flow`, `performance`, `costs`등의 것과 현재의 상황과 `gap`을 줄여 나가는 것을 debugging이라고 한다.
 <br />
 
-## Interactive Debugging
+## 🐞Interactive Debugging
 ### Debug Tool 사용방법
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/7a0bfb06-4c64-4316-95b5-4f0f4e069bc4" width="60%" height="auto" /> 
 
@@ -12,3 +12,10 @@
    2. VS Code의 Debug버튼 클릭 -> `Run and Deug` 클릭
    3. `Node.js` 클릭
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/7e056f46-6a09-4f5b-a826-2fc6ce12dbbd" width="60%" height="auto" />  
+
+`Continue :` 다음 Breakpoint로 이동.  
+`Step Over :`  
+`Step Into :`  
+`Step Out :`  
+`Restart :`  
+`Stop :`  
