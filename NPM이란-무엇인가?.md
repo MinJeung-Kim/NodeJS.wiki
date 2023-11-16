@@ -43,4 +43,19 @@
   1️⃣.   0️⃣.   0️⃣
 Major  Minor  Patch
 ```
+### Major 
+- 보통은 major버전 1.0.0부터 시작.
+- 기존 제품에서 정말 다른 기능들이 대거 수정되거나 추가 또는 1.0.0에서 동작하는 기능에 변경사항이 생겼을 경우.
+- 2.0.0
 
+### Minor  
+- 작은 기능이 추가되어 배포할 경우.
+- 1.1.0
+
+### Patch
+- 출시한 버전에 버그 또는 사소한 오류를 수정 후 재 배포할 경우.
+- 1.0.1
+
+### 버전 관리 Docs
+https://docs.npmjs.com/about-semantic-versioning  
+https://semver.npmjs.com/
