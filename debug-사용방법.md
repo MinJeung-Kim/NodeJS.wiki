@@ -11,4 +11,4 @@
    1. `Breakpoint` 잡기
    2. VS Code의 Debug버튼 클릭 -> `Run and Deug` 클릭
    3. `Node.js` 클릭
-
+<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/7e056f46-6a09-4f5b-a826-2fc6ce12dbbd" width="60%" height="auto" />  
