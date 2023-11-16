@@ -1,0 +1,10 @@
+## ⁉️What's Debugging
+- 개발 중 또는 배포된 프로젝트에 문제가 생겼을 경우.
+- 특정한 이슈나 버그에 직면했을 경우 문제를 정의(어떤 버그인지)하는것이 중요하다.
+- 원하는 `ux/ui`, `logic/flow`, `performance`, `costs`등의 것과 현재의 상황과 `gap`을 줄여 나가는 것을 debugging이라고 한다.
+<br />
+
+## Interactive Debugging
+### Debug Tool 사용방법
+
+<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/7a0bfb06-4c64-4316-95b5-4f0f4e069bc4" width="60%" height="auto" /> 
