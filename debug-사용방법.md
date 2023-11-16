@@ -14,8 +14,8 @@
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/7e056f46-6a09-4f5b-a826-2fc6ce12dbbd" width="60%" height="auto" />  
 
 `Continue :` 다음 Breakpoint로 이동.  
-`Step Over :`  
-`Step Into :`  
-`Step Out :`  
+`Step Over :` 코드 한줄 한줄 진행하되, 함수를 호출하는 경우 함수 안으로 들어가진 않는다.  
+`Step Into :` 코드를 한줄 씩 읽다가 Step Into를 클릭하면 함수 안으로 들어간다.  
+`Step Out :` 함수를 호출한 시점 밖으로 나간다.  
 `Restart :`  
 `Stop :`  
