@@ -1,1 +1,2 @@
 1. [Node.js란 무엇인가?](https://github.com/MinJeung-Kim/NodeJS/wiki/What's-Node.js-%3F)
+2. [NPM이란 무엇인가?](https://github.com/MinJeung-Kim/NodeJS/wiki/NPM%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%3F)
