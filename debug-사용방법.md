@@ -57,6 +57,6 @@
        ] 
    ```
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/3715e7f3-fdc8-4fc3-a9a5-26783cac9966" width="65%" height="auto" />  
-<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/cb177f1a-818e-4ddc-b7f1-75ba04497f36" width="65%" height="auto" />    
- 
+<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/cb177f1a-818e-4ddc-b7f1-75ba04497f36" width="65%" height="auto" />   
+<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/c4a4dcbe-8363-4471-bf59-b93dcd0af6d8" width="65%" height="auto" />     
 
