@@ -31,3 +31,8 @@
 - `npm init --yes`를 사용하면 자동으로 옵션이 설정되어 만들어진다.
    <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/2c5785ac-ae37-4375-a366-ed2aeb68b660" width="60%" height="auto" /> 
 - `scripts{}`에 `"roxie": "node app"` 임의로 명령어를 지정했다면 `$npm run roxie`로 `run`을 붙여서 사용한다.
+<br />
+
+## License(ISC)
+- license의 종류 확인 : https://spdx.org/licenses/  
+- ISC 정보(한국어) 확인 : https://www.olis.or.kr/license/Detailselect.do?lType=spdx&lId=1074
