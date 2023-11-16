@@ -39,3 +39,24 @@
       - `Log Message :` 사용할 log message 
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/1dac122e-56e7-47e9-afe7-2633a775714f" width="65%" height="auto" />  
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/130fc4f7-ae24-4ec7-bf8e-8a58730cb306" width="65%" height="auto" />   
+<br />
+<br />
+
+## Debug 자동 재 실행
+- 코드를 수정할 경우, 디버그를 멈추고 다시 시작해야되는 불편함 개선.
+- `create a launch.json file` -> `Node.js`
+- launch.json파일이 생성되면 configurations에 아래 코드 추가.
+   ```json
+   // launch.json
+    "configurations": [
+           {
+               ...
+               "runtimeExecutable": "nodemon",
+               "restart": true
+           }
+       ] 
+   ```
+<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/3715e7f3-fdc8-4fc3-a9a5-26783cac9966" width="65%" height="auto" />  
+<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/cb177f1a-818e-4ddc-b7f1-75ba04497f36" width="65%" height="auto" />    
+ 
+
