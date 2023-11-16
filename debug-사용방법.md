@@ -32,7 +32,10 @@
 
 - **Edit Breakpoint**
    - 반복문에서 활용할 수 있는 옵션.
-   - 원하는 조건일 때만 Breakpoint활성화
+   - 원하는 조건일 때만 `Breakpoint`활성화
    - `Breakpoint` -> 오른쪽 마우스 클릭 -> `Edit Breakpoint`
+      - `Expression :` 문장 표현식 
+      - `Hit Count :` 호출이 몇번 되었을 때 멈출 건지
+      - `Log Message :` 사용할 log message 
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/1dac122e-56e7-47e9-afe7-2633a775714f" width="65%" height="auto" />  
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/130fc4f7-ae24-4ec7-bf8e-8a58730cb306" width="65%" height="auto" />   
