@@ -41,4 +41,19 @@
 ### Request URL
 - URL : **Uniform Resource Locator**의 약자.
 - 서버에 요청할 때, 어떤 리소스를 원하는지 특정한 리소스의 경로를 나타냄.
+- 클라이언트가 서버의 특정 위치에 있는 리소스에 접근하기 위해서 서버의 무엇을 원하는지를 나타낼 수 있다.
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/37b5cb47-5f8d-4ea9-becd-6220945a0fa4" width="65%" height="auto">  
+
+### Request Methods
+- 리소스(URL)를 이용해서 어떤 액션을 원하는지 명시.
+
+| Methods | Desc | responses | 
+|---|---|---|
+|`GET`| get |---|
+|`POST`| create |---|
+|`PUT`| replace |---|
+|`DELETE`| delete |---|
+|`PATCH`| replace partially |---|
+|`HEAD`| get without body |---|
+|`OPTIONS`| all supported methods for URL |---|
+|`TRACE`| echoes the received request |---|
