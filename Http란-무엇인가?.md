@@ -18,7 +18,7 @@
    ``` 
 
 ### HTTP 버전별 특징
-| version | category | feature |
+| Version | Category | Feature |
 |---|---|---|
 |**HTTP v1**|HTTP, HTTPs| • text-based <br /> • uncompressed headers <br /> • one file at a time <br /> • inefficient|
 |**HTTP v2**|HTTP, **HTTPs**|• binary based protocol efficient / secure <br/> • header compression <br /> • multiplexing <br /> • Stream prioritization|
@@ -28,7 +28,7 @@
 ## 🎰[Status Codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
 - HTTP 표준에서 정의된 브라우저, 모바일, 서버등 간의 공통적으로 약속된 언어.  
 
-| Code | Desc | responses |
+| Code | Desc | Responses |
 |---|---|---|
 |1XX|Informational| • **100** : `Continue` 임시적인 응답. 클라이언트가 계속해서 요청을 하거나 이미 요청을 완료한 경우에는 무시해도 되는 것. <br /> • **102** : `Processing` 서버가 요청을 수신하였으며 이를 처리하고 있지만, 아직 제대로 된 응답을 알려줄 수 없음.  | 
 |2XX|Successful| • **200** : `OK` 요청 성공. <br /> • **201** : `Created` 성공적 결과로 새로운 리소스가 생성.<br /> • **204** : `No Content` 요청을 수신하였지만 그에 응하여 행동할 수 없음. |
@@ -47,7 +47,7 @@
 ### Request Methods
 - 리소스(URL)를 이용해서 어떤 액션을 원하는지 명시.
 
-| Methods  | Desc               | responses | Permissions | 
+| Methods  | Desc               | Responses | Permissions | 
 |----------|--------------------|-----------| ------------|
 | `GET`    | get                | **200** `OK` <br /> <br /> **401** `Unauthorized` <br />  **403** `Forbidden` <br />  **404** `Not Found` <br /> **405**  `Method Not Allowed` | Read Only |
 | `POST`   | create             | **201** `Created` <br /> <br /> **401** `Unauthorized` <br />  **403** `Forbidden` <br />  **404** `Not Found` <br /> **409**  `Conflict` | Read & Write |
