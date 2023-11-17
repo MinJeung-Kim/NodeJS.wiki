@@ -48,3 +48,54 @@ app.get("/sky/:id", (req, res, next) => {
 
 app.listen(8080);
 ```
+
+## 🚪Middleware의 특징
+```js
+// app.js
+import express from "express";
+const app = express();
+
+// all : /api 에서만 호출 가능.
+app.all("/api", (req, res, next) => {
+  console.log("all");
+  next();
+});
+
+// use: /sky를 포함한 어떤 경로에서도 호출 가능
+app.use("/sky", (req, res, next) => {
+  console.log("use");
+  next();
+});
+
+app.get(
+  "/",
+  (req, res, next) => {
+    console.log("first");
+    // next('route'); // 다음 미들웨어로 이동
+    // next(new Error("error"));
+    if(true){
+        // 조건문에서는 return을 꼭 적어줘야 한다.
+        return res.send('Hello');
+    }
+    res.send("Hello");
+  },
+  (req, res, next) => {
+    console.log("first2");
+  }
+);
+
+// 존재하지 않는 url 호출 했을 경우
+app.use((req, res, next) => {
+  res.status(404).send("Not available!@_@");
+});
+// 🌟error handler를 꼭 정의해야함.
+app.use((error, req, res, next) => {
+  console.error(error);
+  res.status(500).send("Sorry, try later!");
+});
+app.get("/", (req, res, next) => {
+  console.log("second");
+});
+
+app.listen(8080);
+```
