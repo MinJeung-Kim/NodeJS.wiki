@@ -35,3 +35,10 @@
 |3XX|Redirection| • **301** : `Moved Permanently` 요청한 리소스의 URI가 변경되었음을 의미.<br /> • **302** : `Found` 요청한 리소스의 URI가 일시적으로 변경되었음을 의미.  <br /> • **303** : `See Other` 요청한 리소스를 다른 URI에서 GET 요청을 통해 얻어야 할 때, 서버가 클라이언트로 직접 보내는 응답. <br /> • **307** : `Temporary Redirect` 임시적인 리다이랙트로, 만약 첫 요청에 POST가 사용되었다면, 두번째 요청도 반드시 POST를 사용. <br /> • **308** : `Permanent Redirect` 영구적인 리다이랙트로, 307과 동일. |
 |4XX|Client error| • **400** : `Bad Request` 잘못된 문법으로 인하여 서버가 요청을 이해할 수 없음을 의미.<br /> • **401** : `Unauthorized` 클라이언트는 요청한 응답을 받기 위해서는 반드시 스스로를 인증해야함을 의미. <br /> • **403** : `Forbidden` 인증했지만, 권한이 없을 경우.  <br /> • **404** : `Not Found` 원하는 URL이 없을 경우. <br /> • **405** : `Method Not Allowed` 해당 URL에 한해서 쓰고, 삭제하는 기능이 허용되지 않을 경우.  <br /> • **409** : `Conflict` 요청이 현재 서버의 상태와 충돌될 때.    |
 |5XX|Server error| • **500** : `Internal Server Error` 서버 내부에서 문제가 발생해서 처리하지 못할 경우. <br /> • **502** : `Bad Gateway` 중간 서버가 응답을 처리하지 못할 경우.  <br /> • **503** : `Service Unavailable` URL요청을 처리할 준비가 되지 않았을 경우.   |
+<br />
+
+## 👉Request Method
+### Request URL
+- URL : Uniform Resource Locator의 약자.
+- 서버에 요청할 때, 어떤 리소스를 원하는지 특정한 리소스의 경로를 나타냄.
+<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/37b5cb47-5f8d-4ea9-becd-6220945a0fa4" width="65%" height="auto">  
