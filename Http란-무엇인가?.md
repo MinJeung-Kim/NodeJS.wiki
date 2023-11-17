@@ -7,3 +7,12 @@
      🖥️     ⇄    🗄️
    client        server  
    ``` 
+
+### HTTPs
+- **Hypertext Transfer Protocol Secure**의 약자.
+- HTTP에 보안이 추가된 프로토콜.
+- 데이터를 `TLS/SSL`방식으로 **암호화**하기때문에 제 3자로 부터 데이터를 보호한다.
+   ```
+     🖥️     ⇄      🗄️
+   client   🛡️    server  
+   ``` 
