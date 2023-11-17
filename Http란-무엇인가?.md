@@ -50,7 +50,7 @@
 | Methods | Desc | responses | 
 |---|---|---|
 |`GET`| get | **200** `OK` <br /> <br /> **401** `Unauthorized` <br />  **403** `Forbidden` <br />  **404** `Not Found` <br /> **405**  `Method Not Allowed` |
-|`POST`| create |---|
+|`POST`| create | **201** `Created` <br /> <br /> **401** `Unauthorized` <br />  **403** `Forbidden` <br />  **404** `Not Found` <br /> **409**  `Conflict` |
 |`PUT`| replace |---|
 |`DELETE`| delete |---|
 |`PATCH`| replace partially |---|
