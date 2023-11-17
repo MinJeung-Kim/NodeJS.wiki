@@ -168,3 +168,6 @@ app.use((error, req, res, next) => {
 
 app.listen(8080);
 ```
+
+### Route
+<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/900728fd-9755-45ae-b7f6-609197b1b8c3" width="70%" height="auto">  
