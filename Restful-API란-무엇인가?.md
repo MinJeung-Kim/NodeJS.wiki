@@ -31,7 +31,9 @@
 
 ## 🎨Web APIs 디자인
 - 서버에 있는 특정한 데이터를 클라이언트에게 CRUD를 지원해준다.
-- [YouTube Data API Docs](https://developers.google.com/youtube/v3/docs/videos)
-
+- 통상적으로 사용하는 API 디자인 예
+    - [YouTube Data API Docs](https://developers.google.com/youtube/v3/docs/videos)
+- 클라이언트가 요청한 도메인에 관련된 모든 정보들의 링크들을 response에 포함해서 보내주는 API디자인이 잘된 예
+   - [GitHub Docs](https://docs.github.com/en/rest/pulls/pulls?apiVersion=2022-11-28)
 
  
