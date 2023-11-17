@@ -115,3 +115,56 @@ app.post("/", (req, res, next) => {
 
 app.listen(8080);
 ```
+
+### 에러 처리(동기, 비동기)
+```js
+// app.js
+
+import express from "express";
+import fs from "fs";
+import fsAsync from "fs/promises";
+
+const app = express();
+
+app.use(express.json());
+
+app.get("/file", (req, res) => {
+  FileSystem.readFile("/file1.txt", (err, data) => {
+    if (err) {
+      res.sendStatus(404);
+    }
+  });
+});
+
+app.get("/file1", (req, res) => {
+  try {
+    const data = fs.readFileSync("/file1.txt");
+    res.ressend(data);
+  } catch (error) {
+    res.sendStatus(404);
+  }
+});
+
+app.get("/file2", (req, res) => {
+  fsAsync
+    .readFile("/file2.txt") //
+    .then((data) => res.send(data))
+    .catch((error) => res.sendStatus(404));
+});
+
+app.get("/file3", async (req, res) => {
+  try {
+    const data = await fsAsync.readFile("/file3.txt");
+    res.send(data);
+  } catch (error) {
+    res.sendStatus(404);
+  }
+});
+
+app.use((error, req, res, next) => {
+  console.error(error);
+  res.status(500).send("Sorry, try later!");
+});
+
+app.listen(8080);
+```
