@@ -60,4 +60,4 @@
 <br />
 
 ## 🧠[HTTP headers](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers)
-
+- 표준화된 keyword를 사용하는 것이 좋다.
