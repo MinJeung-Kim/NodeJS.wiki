@@ -47,13 +47,13 @@
 ### Request Methods
 - 리소스(URL)를 이용해서 어떤 액션을 원하는지 명시.
 
-| Methods | Desc | responses | 
-|---|---|---|
-|`GET`| get | **200** `OK` <br /> <br /> **401** `Unauthorized` <br />  **403** `Forbidden` <br />  **404** `Not Found` <br /> **405**  `Method Not Allowed` |
-|`POST`| create | **201** `Created` <br /> <br /> **401** `Unauthorized` <br />  **403** `Forbidden` <br />  **404** `Not Found` <br /> **409**  `Conflict` |
-|`PUT`| replace |**200** `OK` <br /> **204** `No Content` <br /> <br />  **403** `Forbidden` <br />  **404** `Not Found` <br />  **405**  `Method Not Allowed`|
-|`DELETE`| delete |^     |
-|`PATCH`| replace partially |^     |
-|`HEAD`| get without body |---|
-|`OPTIONS`| all supported methods for URL |---|
-|`TRACE`| echoes the received request |---|
+| Methods  | Desc               | responses |
+|----------|--------------------|-----------|
+| `GET`    | get                | **200** `OK` <br /> <br /> **401** `Unauthorized` <br />  **403** `Forbidden` <br />  **404** `Not Found` <br /> **405**  `Method Not Allowed` |
+| `POST`   | create             | **201** `Created` <br /> <br /> **401** `Unauthorized` <br />  **403** `Forbidden` <br />  **404** `Not Found` <br /> **409**  `Conflict` |
+| `PUT`    | replace            | **200** `OK` <br /> **204** `No Content` <br /> <br />  **403** `Forbidden` <br />  **404** `Not Found` <br />  **405**  `Method Not Allowed` |
+| `DELETE` | delete             | **200** `OK` <br /> **204** `No Content` <br /> <br />  **403** `Forbidden` <br />  **404** `Not Found` <br />  **405**  `Method Not Allowed` |
+| `PATCH`  | replace partially  | **200** `OK` <br /> **204** `No Content` <br /> <br />  **403** `Forbidden` <br />  **404** `Not Found` <br />  **405**  `Method Not Allowed` |
+| `HEAD`   | get without body   | ---       |
+| `OPTIONS`| all supported methods for URL | ---       |
+| `TRACE`  | echoes the received request | ---       |
