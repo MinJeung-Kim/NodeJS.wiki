@@ -27,4 +27,11 @@
 6. Uniform interface
 - (중요) RESTful System인지 아닌지 확인할 수 있다.
  ```
+<br />
+
+## 🎨Web APIs 디자인
+- 서버에 있는 특정한 데이터를 클라이언트에게 CRUD를 지원해준다.
+- [YouTube Data API Docs](https://developers.google.com/youtube/v3/docs/videos)
+
+
  
