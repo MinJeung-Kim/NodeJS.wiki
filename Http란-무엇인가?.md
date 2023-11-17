@@ -25,7 +25,7 @@
 |**HTTP v3**|**HTTPs**|• TCP → UDP |
 <br />
 
-## [Status Codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
+## 🎰[Status Codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
 - HTTP 표준에서 정의된 브라우저, 모바일, 서버등 간의 공통적으로 약속된 언어.  
 
 | Code | Desc | responses | 
