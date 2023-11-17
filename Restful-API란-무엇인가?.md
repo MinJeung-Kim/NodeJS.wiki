@@ -27,6 +27,4 @@
 6. Uniform interface
 - (중요) RESTful System인지 아닌지 확인할 수 있다.
  ```
-
-### Uniform interface
-1. 클라이언트 요청에서 서버의 어떤 자원을 원하는지 알 수 있어야한다.
+ 
