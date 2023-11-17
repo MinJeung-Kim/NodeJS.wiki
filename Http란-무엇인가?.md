@@ -17,8 +17,10 @@
    client   🛡️    server  
    ``` 
 
+### HTTP 버전별 특징
 | version | category | feature |
 |---|---|---|
-|HTTP v1|HTTP, HTTPs| • text-based <br /> • uncompressed headers <br /> • one file at a time <br /> • inefficient|
-|HTTP v2|HTTP, **HTTPs**|• binary based protocol efficient / secure <br/> • header compression <br /> • multiplexing <br /> • Stream prioritization|
-|HTTP v3|**HTTPs**|• TCP → UDP |
+|**HTTP v1**|HTTP, HTTPs| • text-based <br /> • uncompressed headers <br /> • one file at a time <br /> • inefficient|
+|**HTTP v2**|HTTP, **HTTPs**|• binary based protocol efficient / secure <br/> • header compression <br /> • multiplexing <br /> • Stream prioritization|
+|**HTTP v3**|**HTTPs**|• TCP → UDP |
+
