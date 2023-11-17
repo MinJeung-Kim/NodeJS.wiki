@@ -37,7 +37,7 @@
 |5XX|Server error| • **500** : `Internal Server Error` 서버 내부에서 문제가 발생해서 처리하지 못할 경우. <br /> • **502** : `Bad Gateway` 중간 서버가 응답을 처리하지 못할 경우.  <br /> • **503** : `Service Unavailable` URL요청을 처리할 준비가 되지 않았을 경우.   |
 <br />
 
-## 👉Request Method
+## 👉[Request Method](https://developer.mozilla.org/ko/docs/Web/HTTP/Methods)
 ### Request URL
 - URL : **Uniform Resource Locator**의 약자.
 - 서버에 요청할 때, 어떤 리소스를 원하는지 특정한 리소스의 경로를 나타냄.
