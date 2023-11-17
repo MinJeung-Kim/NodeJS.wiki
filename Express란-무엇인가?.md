@@ -171,3 +171,38 @@ app.listen(8080);
 
 ### Route
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/900728fd-9755-45ae-b7f6-609197b1b8c3" width="70%" height="auto">  
+
+### 유용한 미들웨어
+```js
+import express from "express";
+import postRouter from "./router/post.js";
+import userRouter from "./router/user.js";
+
+const app = express();
+
+app.use(express.json()); // REST API -> Body
+app.use(express.urlencoded({ extended: false })); // HTML Form -> Body
+
+const options = {
+  dotfiles: "ignore", // 숨겨진 파일 보이지않기,
+  etag: false, 
+  index: false,
+  maxAge: "id",
+  redirect: false,
+  setHeaders: function (res, path, stat) {
+    res.set("x-timestamp", Date.now());
+  },
+};
+app.use(express.static("public", options)); //public 폴더안의 모든 파일을 읽을 수 있음.
+
+app.use("/posts", postRouter);
+app.use("/users", userRouter);
+
+app.use((error, req, res, next) => {
+  console.error(error);
+  res.status(500).send("Sorry, try later!");
+});
+
+app.listen(8080);
+
+```
