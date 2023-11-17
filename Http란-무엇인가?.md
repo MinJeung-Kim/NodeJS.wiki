@@ -54,6 +54,6 @@
 | `PUT`    | replace            | **200** `OK` <br /> **204** `No Content` <br /> <br />  **403** `Forbidden` <br />  **404** `Not Found` <br />  **405**  `Method Not Allowed` |
 | `DELETE` | delete             | **200** `OK` <br /> **204** `No Content` <br /> <br />  **403** `Forbidden` <br />  **404** `Not Found` <br />  **405**  `Method Not Allowed` |
 | `PATCH`  | replace partially  | **200** `OK` <br /> **204** `No Content` <br /> <br />  **403** `Forbidden` <br />  **404** `Not Found` <br />  **405**  `Method Not Allowed` |
-| `HEAD`   | get without body   | ---       |
-| `OPTIONS`| all supported methods for URL | ---       |
-| `TRACE`  | echoes the received request | ---       |
+| `HEAD`   | get without body   | **200** `OK` <br /> <br /> **401** `Unauthorized` <br /> **403** `Forbidden` <br />  **404** `Not Found` <br />  **405**  `Method Not Allowed` |
+| `OPTIONS`| all supported methods for URL  | **200** `OK` <br /> <br /> **401** `Unauthorized` <br /> **403** `Forbidden` <br />  **404** `Not Found` <br />  **405**  `Method Not Allowed` |
+| `TRACE`  | echoes the received request  | **200** `OK` <br /> <br /> **401** `Unauthorized` <br /> **403** `Forbidden` <br />  **404** `Not Found` <br />  **405**  `Method Not Allowed` |
