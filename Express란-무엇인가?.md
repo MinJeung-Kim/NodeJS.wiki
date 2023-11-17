@@ -172,7 +172,7 @@ app.listen(8080);
 ### Route
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/900728fd-9755-45ae-b7f6-609197b1b8c3" width="70%" height="auto">  
 
-### 유용한 미들웨어
+### 유용한 내부 미들웨어
 ```js
 import express from "express";
 import postRouter from "./router/post.js";
