@@ -57,3 +57,7 @@
 | `HEAD`   | get without body   | **200** `OK` <br /> <br /> **401** `Unauthorized` <br /> **403** `Forbidden` <br />  **404** `Not Found` <br />  **405**  `Method Not Allowed` | Read Only |
 | `OPTIONS`| all supported methods for URL  | **200** `OK` <br /> <br /> **401** `Unauthorized` <br /> **403** `Forbidden` <br />  **404** `Not Found` <br />  **405**  `Method Not Allowed` | Read Only |
 | `TRACE`  | echoes the received request  | **200** `OK` <br /> <br /> **401** `Unauthorized` <br /> **403** `Forbidden` <br />  **404** `Not Found` <br />  **405**  `Method Not Allowed` | Read Only |
+<br />
+
+## 🧠[HTTP headers](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers)
+
