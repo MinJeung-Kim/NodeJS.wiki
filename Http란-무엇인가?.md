@@ -39,6 +39,6 @@
 
 ## 👉Request Method
 ### Request URL
-- URL : Uniform Resource Locator의 약자.
+- URL : **Uniform Resource Locator**의 약자.
 - 서버에 요청할 때, 어떤 리소스를 원하는지 특정한 리소스의 경로를 나타냄.
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/37b5cb47-5f8d-4ea9-becd-6220945a0fa4" width="65%" height="auto">  
