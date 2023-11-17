@@ -99,3 +99,19 @@ app.get("/", (req, res, next) => {
 
 app.listen(8080);
 ```
+
+### POST
+```js
+// app.js
+import express from "express";
+const app = express();
+
+// 요청에 들어오는 body부분을 자동으로 parse해서 보여줌
+app.use(express.json());
+app.post("/", (req, res, next) => {
+  // postmen에서 확인
+  console.log(req.body);// { roxie: 'roxie' }
+});
+
+app.listen(8080);
+```
