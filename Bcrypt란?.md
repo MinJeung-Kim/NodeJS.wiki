@@ -8,3 +8,18 @@
    - `Cost` : 암호화 시, 복잡도
    - `Salt` : 원하는 길이만큼 랜덤한 것 ([길이별 성능 측정](https://auth0.com/blog/hashing-in-action-understanding-bcrypt/))
    - `Hash` : 최종적으로 암호회된 정보   
+
+### [사용방법](https://github.com/kelektiv/node.bcrypt.js#readme)
+```
+npm install bcrypt
+```
+```js
+const bcrypt = require('bcrypt');
+
+const password = 'abcd1234';
+const hashed = bcrypt.hashSync(password, 10);
+console.log(`password: ${password}, hashed: ${hashed}`);
+
+const result = bcrypt.compareSync('abcd123', hashed);
+console.log(result);
+```
