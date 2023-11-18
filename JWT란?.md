@@ -26,7 +26,7 @@ const jwt = require('jsonwebtoken');
 const secret = 'fSTWh2471^%Vw9dmUyYR$BXL*VJhq&N&';
 const token = jwt.sign(
   {
-    id: 'ellie',
+    id: 'roxie',
     isAdmin: false,
   },
   secret,
