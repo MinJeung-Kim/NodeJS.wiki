@@ -23,14 +23,16 @@ $ npm i jsonwebtoken
 ```js
 const jwt = require('jsonwebtoken');
 
-const secret = 'fSTWh2471^%Vw9dmUyYR$BXL*VJhq&N&';
+// 임의 토큰 만들기 => generate a secure password (길이32 권장)
+const secret = 'sCVPiC8jesszMFyGNknudoEQyIY432hs';
 const token = jwt.sign(
   {
+    // 필수적인 데이터만 담기.
     id: 'roxie',
     isAdmin: false,
   },
   secret,
-  { expiresIn: 2 }
+  { expiresIn: 2 } // 몇초안에 만료할 것인지
 );
 
 setTimeout(() => {
@@ -40,4 +42,5 @@ setTimeout(() => {
 }, 3000);
 
 console.log(token);
+
 ```
