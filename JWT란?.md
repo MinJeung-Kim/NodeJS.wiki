@@ -10,7 +10,7 @@ Payload : { 전송 시, 주고받는 인코딩된 데이터 }
 signature : { 인코딩한 Header, Payload, 인코딩시 사용되는 secret }
 ```
 
-### 장접
+### 장점
 - 서버에 state가 없어서 성능에 문제되지않는다.
 
 ### 단점
