@@ -206,3 +206,37 @@ app.use((error, req, res, next) => {
 app.listen(8080);
 
 ```
+### CORS 처리
+```js
+import express from "express";
+import cors from "cors";
+import cookieParser from "cookie-parser";
+
+const app = express();
+
+// cors 미들웨어를 사용하면 일일히 setHeader를 해주지 않아도 된다.
+app.use(
+  cors({
+    origin: ["http://127.0.0.1:5500"], // 특정한(배포한)클라이언트에서만 사용가능.
+    optionsSuccessStatus: 200, // 자동 응답
+    credentials: true, // 사용자 정보 추가 허용 => Access-Control-Allow-Credentials: true
+  })
+);
+
+// 클라이언트와 서버가 다른 도메인일 경우 cors error.
+// app.use((req, res, next) => {
+//   // 'Access-Control-Allow-Origin'을 header에 같이 넣어 줘야함.
+//   res.setHeader("Access-Control-Allow-Origin", "http://127.0.0.1:5500");
+//   res.setHeader(
+//     "Access-Control-Allow-Methods",
+//     "OPTIONS, GET, POST, PUT, DELETE"
+//   );
+//   next();
+// });
+
+app.get("/", (req, res) => { 
+  res.send("Welcome!");
+});
+
+app.listen(8080);
+```
