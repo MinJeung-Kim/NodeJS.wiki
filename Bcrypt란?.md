@@ -6,5 +6,5 @@
 ![2023-11-18 21 59 23](https://github.com/MinJeung-Kim/NodeJS/assets/79193369/f1f8387c-ed33-451c-8fa6-87912b511977)
    - `Alg` : 알고리즘 정보
    - `Cost` : 암호화 시, 복잡도
-   - `Salt` : 원하는 길이만큼 랜덤한 것
-   - `Hash` : 최종적으로 암호회된 정보
+   - `Salt` : 원하는 길이만큼 랜덤한 것 ([길이별 성능 측정](https://auth0.com/blog/hashing-in-action-understanding-bcrypt/))
+   - `Hash` : 최종적으로 암호회된 정보   
