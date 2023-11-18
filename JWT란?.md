@@ -15,3 +15,29 @@ signature : { 인코딩한 Header, Payload, 인코딩시 사용되는 secret }
 
 ### 단점
 - 서버와 클라이언트 간의 jwt를 서로 주고받는데 영원히 만료되지 않는다면 해킹의 위험이 있다.
+
+### [JWT](https://jwt.io/) 사용방법
+```
+$ npm i jsonwebtoken
+```
+```js
+const jwt = require('jsonwebtoken');
+
+const secret = 'fSTWh2471^%Vw9dmUyYR$BXL*VJhq&N&';
+const token = jwt.sign(
+  {
+    id: 'ellie',
+    isAdmin: false,
+  },
+  secret,
+  { expiresIn: 2 }
+);
+
+setTimeout(() => {
+  jwt.verify(token, secret, (error, decoded) => {
+    console.log(error, decoded);
+  });
+}, 3000);
+
+console.log(token);
+```
