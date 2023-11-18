@@ -240,3 +240,43 @@ app.get("/", (req, res) => {
 
 app.listen(8080);
 ```
+
+### 유용한 외부 미들웨어
+```js
+import cookieParser from 'cookie-parser';
+import express from 'express';
+import morgan from 'morgan'; // 서버에 어떤 요청이 왔는지 모니터링 기능
+import cors from 'cors';
+import helmet from 'helmet';  // 공통적으로 보안에 필요한 headers추가 기능.
+
+// http://expressjs.com/en/resources/middleware/morgan.html
+const app = express();
+
+// cookie-parser
+// morgan
+// cors
+// helmet
+
+// cookie-parser
+// key: Cookie
+// value: yummy_cookie=choco; tasty_cookie=strawberry
+
+const corsOptions = {
+  origin: ['http://localhost:3000'],
+  optionsSuccessStatus: 200, // for options request
+  credentials: true, // Access-Control-Allow-Credentials: true
+};
+
+app.use(cookieParser()); // http://expressjs.com/en/resources/middleware/cookie-parser.html
+app.use(morgan('common')); // http://expressjs.com/en/resources/middleware/morgan.html
+app.use(cors(corsOptions));
+app.use(helmet()); // https://github.com/helmetjs/helmet
+
+app.get('/', (req, res) => {
+  console.log(req.cookies); // it will be undefined without cookie-parser
+  console.log(req.cookies.yummy_cookie);
+  res.send('Welsome!');
+});
+
+app.listen(8080);
+```
