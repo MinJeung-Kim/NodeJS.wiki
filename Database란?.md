@@ -53,3 +53,6 @@
 - **Object Document Mapper**의 약자
 - 오브젝트를 Document로 매핑해준다.
 - `mongoose`
+<br />
+
+## SQL과 NoSQL의 차이점
