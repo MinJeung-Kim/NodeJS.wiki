@@ -1,6 +1,6 @@
 ## ⁉️What's a Database
 - 컴퓨터 파일 시스템에서 관련있는 데이터들 끼리 모아 놓은 곳.
-- 하나의 파일에 데이터를 저장해놓고 쓴다면 읽고,쓰고,닫는 기능까지 하나씩 읽어서 찾아야하기 때문에 성능에 문제가 있다.
+- 하나의 파일에 데이터를 저장해놓고 쓴다면 읽고,쓰는 기능까지 하나씩 읽어서 찾아야하기 때문에 성능에 문제가 있다.
 - 이러한 문제를 해결하기 위해 나온것이 **DBMS**이다.
 - `DBMS` : **Database Management System**
    - 데이터베이스를 편리하게 관리해주는 시스템.
@@ -8,3 +8,12 @@
    - 보안성에 뛰어나다.
    - 엔진 자체가 데이터를 읽고, 쓰는데 최적화되어 있다.
    - `ORACLE`, `MySQL`, `DynamoDB`, `PostgreSQL`, `mongoDB`
+
+### DBMS 종류
+
+| Category        | Desc                         | EX                |
+| --------------  | ---------------------------- | ------------------- |
+| `1974` **SQL**<br /> (Structured Query Language)  | • `RDBMS`(**Relational**DBMS)<br /> • 관계형 데이터베이스<br /> • 질의 응답을 하는 언어   |<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/b99a122b-f4c3-4ee6-8731-2f13faf9de7f" width="200" height="auto">  
+ |
+|                 | Content Cell  |
+ 
