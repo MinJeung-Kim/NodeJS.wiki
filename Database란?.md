@@ -35,8 +35,9 @@
 - **Graph** : `neo4j`
 - **Document** : `mongoDB`
 - **Key-Value** : `Redis`, `DynamoDB`
+<br />
 
-## ORM / ODM
+## 📑ORM / ODM
 ### ORM
 - **Object Relational Mapping**의 약자
 - 코드상에서 작성한 오브젝트를 자동으로 DB에 스키마를 만들고 저장하고 읽어와서 코드로 변환해준다.
