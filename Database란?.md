@@ -55,7 +55,8 @@
 - `mongoose`
 <br />
 
-## 🤷SQL과 NoSQL의 차이점
+## 🤷SQL과 NoSQL
+### 차이점
 | Category  | Getting Started   | Data structure       | Aggregate Queries    | Scaling for High Input | Running cost
 | --------  | ----------------- | -------------------- | -------------------- | ---------------------- | -------------- |
 | **SQL**   | Medium            | Schema ⭕ / Fixed    | Easy (관계형)        | Difficult              | Costly         |
