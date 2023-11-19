@@ -1,5 +1,5 @@
-## [MySQL](https://dev.mysql.com/downloads/) 사용하기
-### MySQL 설치
+## [MySQL](https://dev.mysql.com/doc/refman/8.0/en/) 사용하기
+### [MySQL](https://dev.mysql.com/downloads/) 설치
 - https://velog.io/@bi-sz/MySQL-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0
 
 ### 스키마 정의 
