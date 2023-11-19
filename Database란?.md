@@ -61,3 +61,6 @@
 | --------  | ----------------- | -------------------- | -------------------- | ---------------------- | -------------- |
 | **SQL**   | Medium            | Schema ⭕ / Fixed    | Easy (관계형)        | Difficult              | Costly         |
 | **NoSQL** | Easy              | Schema ❌ / Flexible | Difficult (성능저하) | Easy                   | Cheap          |
+
+### Hybrid approach
+- 필요에 따라 부분적으로 각각 다른 데이터베이스를 사용할 수 있다.
