@@ -13,7 +13,6 @@
 
 | Category        | Desc                         | EX                |
 | --------------  | ---------------------------- | ------------------- |
-| `1974` **SQL**<br /> (Structured Query Language)  | • `RDBMS`(**Relational**DBMS)<br /> • 관계형 데이터베이스<br /> • 질의 응답을 하는 언어   |<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/b99a122b-f4c3-4ee6-8731-2f13faf9de7f" width="200" height="auto">  
- |
-|                 | Content Cell  |
+| `1974` **SQL**<br /> (Structured Query Language)  | • `RDBMS`(**Relational**DBMS)<br /> • 관계형 데이터베이스<br /> • 질의 응답을 하는 언어   |<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/b99a122b-f4c3-4ee6-8731-2f13faf9de7f" width="200" height="auto"> | 
+| `1998` **NoSQL** | • `Key-Value` 데이터베이스<br /> • `Document` 데이터베이스<br /> • `Wide-Column` 데이터베이스<br /> • `graph` 데이터베이스 | 상황에 따라 적절한 데이터베이스를 선택하여 사용. | 
  
