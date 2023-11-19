@@ -15,4 +15,13 @@
 | --------------  | ---------------------------- | ------------------- |
 | `1974` **SQL**<br /> (Structured Query Language)  | • `RDBMS`(**Relational**DBMS)<br /> • 관계형 데이터베이스<br /> • 질의 응답을 하는 언어   |<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/b99a122b-f4c3-4ee6-8731-2f13faf9de7f" width="200" height="auto"> | 
 | `1998` **NoSQL** | • `Key-Value` 데이터베이스<br /> • `Document` 데이터베이스<br /> • `Wide-Column` 데이터베이스<br /> • `graph` 데이터베이스 | 상황에 따라 적절한 데이터베이스를 선택하여 사용. | 
- 
+
+### SQL
+- `table`과 `rows`, `columns`로 이루어져 있다.
+- **각 행마다 특정한 데이터 타입**(number, text, date...)을 지정해 주어야 한다. => Schema 작성
+- Data의 온전함을 보장할 수 있다.  
+
+| Category        | Desc                             | 
+| --------------  | -------------------------------- | 
+| Primary key     | 테이블에서 고유한 식별자를 가진다.  | 
+| Foreign key     | 2가지의 다른 테이블의 관계를 가진다.  | 
