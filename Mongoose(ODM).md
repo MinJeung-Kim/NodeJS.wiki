@@ -8,6 +8,7 @@ $ npm install mongoose --save
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/99b84da0-d6d9-4295-80fb-b159dae8ad79" width="65%" height="auto">  
 
 ### 3. 스키마 작성 및 모델 생성
+- 스키마를 작성하면 타입이 보장되어 안전성을 높일 수 있다.
 ```js
 // data/tweet.js
 
