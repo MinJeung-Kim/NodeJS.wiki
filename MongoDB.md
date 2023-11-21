@@ -1,0 +1,9 @@
+## 🛢️MongoDB 
+- 오브젝트 형태로 저장.
+- 관련있는 데이터는 collections로 저장된다.
+- 하나의 데이터를 독립적으로 만드는 것이 중요하다.
+<br />
+
+## 🦖[MongoDB](https://www.mongodb.com/docs/drivers/node/current/quick-start/) 사용하기
+- MongoDB free 가입 후 database 생성.
+<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/99d39fe1-d847-4a18-9a6c-65c299efe87e" width="60%" height="auto">  
