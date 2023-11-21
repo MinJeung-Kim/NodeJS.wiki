@@ -23,11 +23,12 @@
    ```
 
 ## 🦖[Sequelize v6](https://sequelize.org/api/v6/class/src/associations/base.js~association) 사용하기
+### 1. sequelize 설치
 ```
 $ npm install --save sequelize
 ```
 
-### DB연결
+### 2. DB연결
 ```js
 // db/database.js
 
@@ -70,8 +71,10 @@ sequelize.sync().then((client) => {
 });
 ```
 
-### Login Table
+### 3. Model 정의
 ```js
+// data/auth.js
+
 import SQ from "sequelize";
 import { sequelize } from "../db/database.js";
 
