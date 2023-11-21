@@ -182,3 +182,16 @@ export async function create(text, userId) {
   });
 } 
 ```
+
+- Users 테이블에서 필요한 정보를 중첩하여 가져오지 않기 위해 옵션을 설정해 준다. 
+<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/6e7ca5ea-f1d1-4495-be8e-46495c38088a" width="65%" height="auto"> 
+<br />
+<br />
+<br />
+
+```js
+[Sequelize.col("user.name"), "name"],
+[Sequelize.col("user.username"), "username"],
+[Sequelize.col("user.url"), "url"],
+```
+<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/0547e3e5-e761-481d-88e0-a416b4ba7d3b" width="65%" height="auto">  
