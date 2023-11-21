@@ -7,3 +7,6 @@
 ## 🦖[MongoDB](https://www.mongodb.com/docs/drivers/node/current/quick-start/) 사용하기
 - MongoDB free 가입 후 database 생성.
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/99d39fe1-d847-4a18-9a6c-65c299efe87e" width="60%" height="auto">  
+
+- 비밀번호 확인 방법
+<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/3cb34058-112c-4bc4-a69a-1e6f95ea0cf4" width="60%" height="auto">   
