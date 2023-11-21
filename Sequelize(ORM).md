@@ -22,7 +22,50 @@
    })();
    ```
 
-### [Sequelize v6](https://sequelize.org/api/v6/class/src/associations/base.js~association) 사용하기
+## 🦖[Sequelize v6](https://sequelize.org/api/v6/class/src/associations/base.js~association) 사용하기
 ```
 $ npm install --save sequelize
+```
+
+### DB연결
+```js
+// db/database.js
+
+import mysql from "mysql2";
+import { config } from "../config.js";
+import SQ from "sequelize";
+
+const { host, user, database, password } = config.db;
+export const sequelize = new SQ.Sequelize(database, user, password, {
+  host,
+  dialect: "mysql", // 사용가능한 데이터베이스 명시. default = mysql
+});
+
+const pool = mysql.createPool({
+  host,
+  user,
+  database,
+  password,
+});
+export const db = pool.promise();
+```
+
+```js
+// app.js
+
+...
+import express from "express";
+import { db, sequelize } from "./db/database.js";
+
+const app = express();
+...
+
+db.getConnection().then((connection) => console.log(connection));
+
+// sync 모델에서 정의한 스키마가 존재하지 않는다면 테이블을 새로 생성.
+sequelize.sync().then((client) => {
+  // console.log(client);
+  const server = app.listen(config.host.port);
+  initSocket(server);
+});
 ```
