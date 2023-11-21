@@ -9,3 +9,4 @@
 9. [Bcrypt란?](https://github.com/MinJeung-Kim/NodeJS/wiki/Bcrypt%EB%9E%80%3F)
 10. [웹 소켓이란?](https://github.com/MinJeung-Kim/NodeJS/wiki/Web-Socket%EB%9E%80%3F)
 11. [데이터베이스란?](https://github.com/MinJeung-Kim/NodeJS/wiki/Database%EB%9E%80%3F)
+12. [MySQL 사용방법](https://github.com/MinJeung-Kim/NodeJS/wiki/MySQL-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
