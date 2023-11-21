@@ -2,6 +2,7 @@
 - 오브젝트 형태로 저장.
 - 관련있는 데이터는 collections로 저장된다.
 - 하나의 데이터를 독립적으로 만드는 것이 중요하다.
+- 🌟쿼리의 성능을 위해서 관계를 형성하는 것보다 정보를 중복으로 갖는 것을 선호 한다. 
 <br />
 
 ## 🦖[MongoDB](https://www.mongodb.com/docs/drivers/node/current/quick-start/) 사용하기
