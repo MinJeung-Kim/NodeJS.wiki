@@ -21,6 +21,8 @@
      console.log(jane.toJSON());
    })();
    ```
+<br />
+
 
 ## 🦖[Sequelize v6](https://sequelize.org/api/v6/class/src/associations/base.js~association) 사용하기
 ### 1. sequelize 설치
