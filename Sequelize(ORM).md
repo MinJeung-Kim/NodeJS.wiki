@@ -58,12 +58,10 @@ export const db = pool.promise();
 
 ...
 import express from "express";
-import { db, sequelize } from "./db/database.js";
+import { sequelize } from "./db/database.js";
 
 const app = express();
-...
-
-db.getConnection().then((connection) => console.log(connection));
+... 
 
 // sync 모델에서 정의한 스키마가 존재하지 않는다면 테이블을 새로 생성.
 sequelize.sync().then((client) => {
