@@ -123,3 +123,60 @@ export async function createUser(user) {
   return User.create(user).then((data) => data.dataValues.id);
 }
 ```
+
+### 4. Table 관계 설정
+```js
+// data/tweet.js
+
+import SQ from "sequelize";
+import { db, sequelize } from "../db/database.js";
+import { User } from "./auth.js";
+
+const DataTypes = SQ.DataTypes;
+const Sequelize = SQ.Sequelize;
+
+// model 정의
+const Tweet = sequelize.define("tweet", {
+  id: {
+    type: DataTypes.INTEGER,
+    autoIncrement: true,
+    allowNull: false,
+    primaryKey: true,
+  },
+  text: {
+    type: DataTypes.TEXT,
+    allowNull: false,
+  },
+});
+// belongsTo: Tweet테이블은 User 테이블에 종속된다. => 자동으로 Foreign key생성
+Tweet.belongsTo(User);
+ 
+export async function getAll() {
+  return Tweet.findAll({
+    attributes: [
+      "id",
+      "text",
+      "createdAt",
+      "userId",
+      [Sequelize.col("user.name"), "name"],
+      [Sequelize.col("user.username"), "username"],
+      [Sequelize.col("user.url"), "url"],
+    ],
+    include: {
+      model: User,
+      attributes: [],
+    },
+  }).then((data) => {
+    console.log(data);
+    return data;
+  });
+}
+ 
+
+export async function create(text, userId) {
+  return Tweet.create({ text, userId }).then((data) => {
+    console.log(data);
+    return data;
+  });
+} 
+```
