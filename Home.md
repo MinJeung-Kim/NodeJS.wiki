@@ -12,4 +12,4 @@
 12. [MySQL 사용방법](https://github.com/MinJeung-Kim/NodeJS/wiki/MySQL-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 12. [Sequelize(ORM) 사용방법](https://github.com/MinJeung-Kim/NodeJS/wiki/Sequelize(ORM))
 13. [MongoDB 사용방법](https://github.com/MinJeung-Kim/NodeJS/wiki/MongoDB)
-14. [Mongoose 사용방법](https://github.com/MinJeung-Kim/NodeJS/wiki/Mongoose(ODM))
+14. [Mongoose(ODM) 사용방법](https://github.com/MinJeung-Kim/NodeJS/wiki/Mongoose(ODM))
