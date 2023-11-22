@@ -20,3 +20,21 @@
 ### 1. 사이트 로그인  -> 'Create from scratch'
 ### 2. What to expect 순서에 따라 배포
 <img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/dc6011ab-8cde-487f-8418-5913396164cd" width="60%" height="auto"> 
+
+
+### 3.  PowerShell을 관리자 권한으로 실행한 후 Scoop 설치
+
+<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/348fe66f-9b31-4108-8d18-0f214067675d" width="60%" height="auto"> 
+
+
+```bash
+PS C:\Project\Roxie-Sns\server> Set-ExecutionPolicy RemoteSigned -scope CurrentUser
+PS C:\Project\Roxie-Sns\server> irm get.scoop.sh | iex
+Initializing...
+Downloading ...
+Creating shim...
+Adding ~\scoop\shims to your path.
+Scoop was installed successfully!
+Type 'scoop help' for instructions.
+```
+<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/b1e01e71-f93e-4f12-b1f6-6f674c0583f8" width="60%" height="auto">   
