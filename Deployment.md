@@ -12,3 +12,5 @@
 
 
 ### 2. 
+- frontend : http v2가 지원되고 클라이언트 사이드 렌더링이고 라우트를 사용하므로 netlify를 이용.
+- backend : 통상적으로 Heroku에 많이 배포되지만, 현재까지 http v2를 지원하지 않기 때문에 node.js와 mysql를 지원해주는 platform.sh에 배포.
