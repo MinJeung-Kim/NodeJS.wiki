@@ -11,9 +11,12 @@
    - **Fully managed** : `Heroku`, `netlify`, `platform.sh`, `Glitch` 등 => 자동관리
 
 
-
+### 2. 호스팅 선택
 - frontend : http v2가 지원되고 클라이언트 사이드 렌더링이고 라우트를 사용하므로 netlify를 이용.
 - backend : 통상적으로 Heroku에 많이 배포되지만, 현재까지 http v2를 지원하지 않기 때문에 node.js와 mysql를 지원해주는 platform.sh에 배포.
 <br />
 
 ## [Platorm.sh 배포하기](https://auth.api.platform.sh/register?trial_type=general)
+### 1. 사이트 로그인  -> 'Create from scratch'
+### 2. What to expect 순서에 따라 배포
+<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/dc6011ab-8cde-487f-8418-5913396164cd" width="60%" height="auto"> 
