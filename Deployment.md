@@ -39,7 +39,8 @@ Type 'scoop help' for instructions.
 ```
 
 ### 4. Download the CLI
-<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/b1e01e71-f93e-4f12-b1f6-6f674c0583f8" width="60%" height="auto">   
+<img src="https://github.com/MinJeung-Kim/NodeJS/assets/79193369/b1e01e71-f93e-4f12-b1f6-6f674c0583f8" width="60%" height="auto">
+   
 ```powerShell
 PS C:\Project\Roxie-Sns\server> scoop bucket add platformsh https://github.com/platformsh/homebrew-tap.git
 Checking repo... OK
